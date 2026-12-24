@@ -1,4 +1,4 @@
 # Factory Intelligence OS
 
-An AI-powered platfform for manufacturing analytics.
+An AI-powered platform for manufacturing analytics.
 
