@@ -105,3 +105,52 @@ factory-intelligence-os/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+
+
+Milestone 1 — Data Foundation
+    Sprint 1.1 — Data Ingestion
+    Sprint 1.2 — Data Validation
+    Sprint 1.3 — Data Profiling
+
+Milestone 2 — Machine Learning
+    Sprint 2.1 — Training Pipeline
+    Sprint 2.2 — Evaluation Pipeline
+    Sprint 2.3 — Model Registry
+
+Milestone 3 — Production
+    Sprint 3.1 — REST API
+    Sprint 3.2 — Dashboard
+    Sprint 3.3 — Deployment
+
+new
+Factory-Intelligence-OS/
+│
+├── app/
+│   └── main.py                 # Entry point
+│
+├── config/
+│   └── settings.py             # Configuration
+│
+├── data/
+│   ├── raw/
+│   │   └── ai4i2020.csv
+│   ├── processed/
+│   ├── loader.py
+│   ├── inspector.py
+│   ├── validator.py            # Sprint 2
+│   └── preprocessing.py        # Sprint 3
+│
+├── models/
+│   ├── trainer.py
+│   ├── predictor.py
+│   └── evaluator.py
+│
+├── api/
+│
+├── dashboard/
+│
+├── tests/
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
