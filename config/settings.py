@@ -9,3 +9,7 @@ PROCESSED_DATA_DIR = PROJECT_ROOT / "data" / "processed"
 
 # Default dataset
 DEFAULT_DATASET = RAW_DATA_DIR / "ai4i2020.csv"
+
+# Column names in the AI4I dataset
+TARGET_COLUMN = "Machine failure"
+FAILURE_MODE_COLUMNS = ["TWF", "HDF", "PWF", "OSF", "RNF"]
