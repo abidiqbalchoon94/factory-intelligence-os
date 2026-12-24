@@ -13,7 +13,7 @@ Inspection found 27 rows where the labels disagree:
 - 18 rows have `RNF = 1` but `Machine failure = 0`
 - 9 rows have `Machine failure = 1` but no failure type recorded
 
-We keep these rows and treat `Machine failure` as the source of truth. The validator will report them on every run so the issue stays visible and traceable.
+We keep these rows and treat `Machine failure` as the source of truth. The validator reports them on every run so the issue stays visible and traceable.
 
 ## 4. Class imbalance
 Only 3.39% of rows are failures (339 of 10,000). A model that always predicts "no failure" would be 96.6% accurate while catching none. Models will therefore be judged on recall, precision and related metrics, not accuracy.
